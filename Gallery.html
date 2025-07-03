@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Gallery</title>
+        <meta charset="UTF-8" />
+      <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Explore our website to witness the importance of caring for all PWDs">
+    <meta name="keywords" content="PWDs, NPO, community">
+    <meta charset="ISO-8859-1">
+    <meta charset="windows-1252">
+    <meta charset="UTF-16">
+    <meta charset="ISO-8859-5">
+        <link rel = "stylesheet" href="style.css">
+        <style>figcaption{text-align: center;}</style>
+    </head>
+    <body class="galleryBod">
+         <header>
+      <div class="navbar">
+      <img src="Images/Extra Logo-Photoroom.png" class="logo"/>
+      <nav class="nav-bar">
+        <div class="links-align">
+          <a href="Home.html">Home</a>
+          <a href="About_us.html">About us</a>
+          <a href="Services.html">Services</a>
+          <a href="Gallery.html">Gallery</a>
+          <a href="Contact_us.html">Contact us</a>
+          <div class="hamburger-wrapper">
+          <div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+
+           <div class="hamburger-menu" id="hamburgerMenu">
+   <a href="Home.html">Home</a>
+       <a href="Home.html">Home</a>
+          <a href="About_us.html">About us</a>
+          <a href="Services.html">Services</a>
+          <a href="Gallery.html">Gallery</a>
+          <a href="Contact_us.html">Contact us</a>
+          <a href="enquiry.html">Enquiries</a>
+  </div>
+  </div>
+        </div>
+      </nav>
+      </div>
+    </header>
+        
+        <main>
+            <br><br><br><br><br><br>
+            <div class="border-class">
+            <h1 class="Text-style"><marquee>Gallery</marquee></h1>
+            </div>
+            <br><br><br><br><br><br>
+ <div class="galleryDiv">  
+    <fieldset class="galleryFieldset">        
+<img src="Images/1.jpg" class="gallerypics"  onclick="openLightbox(0)"/>
+<img src="Images/2.jpg" class="gallerypics"   onclick="openLightbox(1)"/> 
+<img src="Images/3.jpg"  class="gallerypics"  onclick="openLightbox(2)"/>
+<img src="Images/4.jpeg" class="gallerypics"  onclick="openLightbox(3)"/> 
+<img src="Images/WhatsApp Image 2025-05-03 at 17.48.50.jpeg"  class="gallerypics"  onclick="openLightbox(4)"/>
+<img src="Images/6.jpeg" class="gallerypics"  onclick="openLightbox(5)"/>
+<img src="Images/7.jpeg" class="gallerypics"  onclick="openLightbox(6)"/> 
+<img src="Images/10.jpeg" class="gallerypics"  onclick="openLightbox(7)"/> 
+<img src="Images/11.jpeg" class="gallerypics"  onclick="openLightbox(8)"/> 
+<img src="Images/12.jpeg" class="gallerypics"  onclick="openLightbox(9)"/> 
+<img src="Images/13.jpeg" class="gallerypics"  onclick="openLightbox(10)"/> 
+<img src="Images/14.jpeg" class="gallerypics"  onclick="openLightbox(11)"/> 
+<img src="Images/15.jpeg" class="gallerypics"  onclick="openLightbox(12)"/> 
+<img src="Images/16.jpeg" class="gallerypics"  onclick="openLightbox(13)"/> 
+</fieldset>
+</div>
+
+<div id="lightbox" class="lightbox">
+  <span class="close" onclick="closeLightbox()">×</span>
+  <img id="lightbox-img">
+  <div class="nav left" onclick="prevImage()">&#10094;</div>
+  <div class="nav right" onclick="nextImage()">&#10095;</div>
+</div>
+</main>
+<div class="bottom-Page">
+        <h1>Contact Info</h1>
+        <p>+27 67 688 2316</p>
+        <p>st10489240@rcconnect.edu.za</p>
+        <p>26952 Madiba Street Kwa-Thema ext3</p>
+
+    <footer>&copy;ST10489240 <p><span id="time"></span></p></footer>
+    </div>
+     <script>
+      /*to add the transistion in the sticky header*/
+      window.addEventListener("scroll", function(){
+        const header = document.querySelector("header");
+        header.classList.toggle("scrolled", window.scrollY > 50);
+      });
+
+      /*with this effect text will appear as you scroll*/
+const targets = document.querySelectorAll(".fade-in-target");
+
+function handleScroll() {
+  targets.forEach(target => {
+    const position = target.getBoundingClientRect().top;
+    const screenHeight = window.innerHeight;
+
+    if (position < screenHeight - 100) {
+      target.classList.add("fade-in-visible");
+    }
+  });
+}
+
+window.addEventListener("scroll", handleScroll);
+
+ function toggleMenu() {
+  const menu = document.querySelector(".hamburger-menu");
+  menu.classList.toggle("show");
+}
+
+const images = [
+  "Images/1.jpg",
+  "Images/2.jpg",
+  "Images/3.jpg",
+  "Images/4.jpeg",
+  "Images/WhatsApp Image 2025-05-03 at 17.48.50.jpeg",
+  "Images/6.jpeg",
+  "Images/7.jpeg",
+  "Images/10.jpeg",
+  "Images/11.jpeg",
+  "Images/12.jpeg",
+  "Images/13.jpeg",
+  "Images/14.jpeg",
+  "Images/15.jpeg",
+  "Images/16.jpeg"
+];
+
+let currentIndex = 0;
+
+function openLightbox(index) {
+  currentIndex = index;
+  document.getElementById("lightbox-img").src = images[currentIndex];
+  document.getElementById("lightbox").style.display = "block";
+}
+
+function closeLightbox() {
+  document.getElementById("lightbox").style.display = "none";
+}
+
+function nextImage() {
+  currentIndex = (currentIndex + 1) % images.length;
+  document.getElementById("lightbox-img").src = images[currentIndex];
+}
+
+function prevImage() {
+  currentIndex = (currentIndex - 1 + images.length) % images.length;
+  document.getElementById("lightbox-img").src = images[currentIndex];
+}
+
+function updateTime() {
+  const now = new Date();
+  const timeString = now.toLocaleTimeString();
+  document.getElementById("time").textContent = timeString;
+}
+
+setInterval(updateTime, 1000); 
+updateTime(); 
+
+    </script>
+    </body>
+</html>

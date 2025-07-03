@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Services</title>
+       <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Explore our website to witness the importance of caring for all PWDs">
+    <meta name="keywords" content="PWDs, NPO, community">
+    <meta charset="ISO-8859-1">
+    <meta charset="windows-1252">
+    <meta charset="UTF-16">
+    <meta charset="ISO-8859-5">
+        <link rel = "stylesheet" href="style.css">
+        <style>h1{text-align: center;}</style>
+    </head>
+    <body>
+      <header>
+      <div class="navbar">
+      <img src="Images/Extra Logo-Photoroom.png" class="logo"/>
+      <nav class="nav-bar">
+        <div class="links-align">
+          <a href="Home.html">Home</a>
+          <a href="About_us.html">About us</a>
+          <a href="Services.html">Services</a>
+          <a href="Gallery.html">Gallery</a>
+          <a href="Contact_us.html">Contact us</a>
+          <div class="hamburger-wrapper">
+          <div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+
+           <div class="hamburger-menu" id="hamburgerMenu">
+ <a href="Home.html">Home</a>
+         <a href="Home.html">Home</a>
+          <a href="About_us.html">About us</a>
+          <a href="Services.html">Services</a>
+          <a href="Gallery.html">Gallery</a>
+          <a href="Contact_us.html">Contact us</a>
+          <a href="enquiry.html">Enquiries</a>
+  </div>
+  </div>
+        </div>
+      </nav>
+      </div>
+    </header>
+        <main>
+<h1 class="connection">Services Produced by our organization:</h1><br>
+<img  src="Images/4.jpeg" alt="Activities" class="servicespics">
+<div class="moreService">
+<h2>We offer a wide range of programs that include:</h2>
+<ul>
+    <li>Food gardening which is agriculture in short</li>
+<li>Art and Beadwork</li>
+<li>Crochet and Sewing</li>
+<li>Sports and recreation which include a soccer team and a choir that participates in events organized by the Department of social development</li>
+</ul>
+</div>
+<div class="moreService">
+<h1><strong>Through all of these activities we strive to empower our beneficiaries, build confidence, and foster a sense of community</strong></h1>
+<p>You can find all of these images in our <a href="Gallery.html">Gallery page</a> For further referrence</p>
+</div>
+</main>
+       <div class="bottom-Page">
+        <h1>Contact Info</h1>
+        <p>+27 67 688 2316</p>
+        <p>st10489240@rcconnect.edu.za</p>
+        <p>26952 Madiba Street Kwa-Thema ext3</p>
+
+    <footer>&copy;ST10489240 <p><span id="time"></span></p></footer>
+    </div>
+            <script>
+      /*to add the transistion in the sticky header*/
+      window.addEventListener("scroll", function(){
+        const header = document.querySelector("header");
+        header.classList.toggle("scrolled", window.scrollY > 50);
+      });
+
+      /*with this effect text will appear as you scroll*/
+const targets = document.querySelectorAll(".fade-in-target");
+
+function handleScroll() {
+  targets.forEach(target => {
+    const position = target.getBoundingClientRect().top;
+    const screenHeight = window.innerHeight;
+
+    if (position < screenHeight - 100) {
+      target.classList.add("fade-in-visible");
+    }
+  });
+}
+
+window.addEventListener("scroll", handleScroll);
+
+ function toggleMenu() {
+  const menu = document.querySelector(".hamburger-menu");
+  menu.classList.toggle("show");
+}
+
+function updateTime() {
+  const now = new Date();
+  const timeString = now.toLocaleTimeString();
+  document.getElementById("time").textContent = timeString;
+}
+
+setInterval(updateTime, 1000); 
+updateTime(); 
+
+    </script>
+    </body>
+</html>

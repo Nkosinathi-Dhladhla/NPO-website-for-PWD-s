@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<!-- saved from url=(0012)about:srcdoc -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><!--<base href="">--><base href=".">
+  <style class="fcc-hide-header">
+    head *, title, meta, link, script {
+      display: none !important;
+    }
+  </style>
+  <script>
+    window.__frameId = 'fcc-main-frame';
+    window.onerror = function(msg) {
+      const string = msg.toLowerCase();
+      if (string.includes('script error')) {
+        msg = 'Build error, open your browser console to learn more.';
+      }
+      console.log(msg);
+      return true;
+    };
+    document.addEventListener('click', function(e) {
+      let element = e.target;
+      while(element && element.nodeName !== 'A') {
+        element = element.parentElement;
+      }
+      if (element && element.nodeName === 'A' && new URL(element.href).hash === '') {
+        e.preventDefault();
+        window.parent.window.alert(
+          i18nContent.t('misc.iframe-alert', { externalLink: element.href })
+        )
+      }
+      if (element) {
+        const href = element.getAttribute('href');
+        if (!href || href[0] !== '#' && !href.match(/^https?:\/\//)) {
+          e.preventDefault();
+        }
+        else if (href.match(/^#.+/)) {
+          e.preventDefault();
+          const scrollId = href.substring(1);
+          window.location.hash = scrollId;
+        }
+      }
+    }, false);
+    document.addEventListener('submit', function(e) {
+      const action = e.target.getAttribute('action');
+      e.preventDefault();
+      if (action && action.match(/https?:\/\//)) {
+        window.parent.window.alert(
+          i18nContent.t('misc.iframe-form-submit-alert', { externalLink: action  })
+        )
+      }
+    }, false);
+  </script>
+<link rel="stylesheet" data-href="styles.css"><title>Crochet Website</title><link rel="preconnect" href="https://fonts.googleapis.com/"><link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin=""><link href="https://fonts.googleapis.com/css2?family=Pacifico&amp;family=Slackey&amp;display=swap" rel="stylesheet"><style class="fcc-injected-styles">#header-title{
+  font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+  color: #9e3c3b;
+  margin-left: 10px;
+}
+
+#header-img{
+  width: 6rem;
+  height: 90px;
+}
+
+#position{
+  display: flex;
+}
+
+body{
+  margin: 0;
+  background: #a66160;
+}
+
+#header{
+  width: 100%;
+  height: 90px;
+  background-color: #fee1e6d6;
+  margin: 0;
+  padding: 0;
+}
+
+#nav-bar{
+margin-left: auto;
+margin-top: 60px;
+}
+
+a{
+  text-decoration: none;
+  color: #9e3c3b;
+  padding: 5px;
+}
+
+a:hover{
+  background-color:#9e3c3b;
+  color: #ffffff;
+}
+
+.Top{
+  font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+#Slogan{
+  text-align: center;
+}
+
+#submit{
+  margin: 15px;
+  background-color: #9e3c3b;
+  border: none;
+  height: 30px;
+  width: 90px;
+  border-radius: 10%;
+}
+
+#submit:hover{
+  background-color: #9f312f
+}
+
+#Explaination{
+  text-align: center;
+  margin-top: 40px;
+}
+
+#video{
+  text-align: center;
+  margin-top: 100px;
+}
+
+.block{
+  width: 90px;
+  height: auto;
+  background-color: #ffffff;
+}
+</style></head>
+
+
+
+
+
+
+  
+  <body>
+<header id="header">
+  <div id="position">
+<img src="https://media.istockphoto.com/id/1343770994/vector/hand-drawn-heart-shape-skein-of-yarn-with-knitting-needles-in-doodle-style-on-pink.jpg?s=612x612&amp;w=0&amp;k=20&amp;c=zoBz1bYr55Yp80BkeMx65XI1PFzDlDEbJbPVSNVCYek=" id="header-img">
+<h1 id="header-title">ABO'S CRAFTS</h1>
+<nav id="nav-bar">
+  <a href="https://www.freecodecamp.org/learn/2022/responsive-web-design/build-a-product-landing-page-project/build-a-product-landing-page#">About us</a>
+  <a href="https://www.freecodecamp.org/learn/2022/responsive-web-design/build-a-product-landing-page-project/build-a-product-landing-page#">Shopping guide</a>
+  <a href="https://www.freecodecamp.org/learn/2022/responsive-web-design/build-a-product-landing-page-project/build-a-product-landing-page#">Pricing</a>
+</nav>
+</div>
+</header>
+<main>
+  <div id="Slogan">
+    <h1 class="Top">Hancrafted art</h1>
+    <form id="form">
+      <input type="email" placeholder="enter your email" id="email">
+      <div>
+      <input type="submit" id="submit" value="Get started">
+      </div>
+    </form>
+  </div>
+  <div id="Explaination">
+    <h1 class="Top">Premium materials!</h1>
+    <p>Crafted with exceptional quality and attention to detail</p>
+    <h1 class="Top">Fast shipping!</h1>
+    <p>We value customer urgency and we make it our top priority to deliver the products fast and efficiently</p>
+    <h1 class="Top">Quality Assurance!</h1>
+    <p>We try our best to make sure that we meet a high standard to make long lasting and aesthetically appealing clothing </p>
+  </div>
+  <div id="video">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/tfPwMMcSh1Q?si=UT-LJ-ygSWRaeV0D" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen=""></iframe>
+  </div>
+  <div id="prices">
+<div class="block"></div>
+<div class="block"></div>
+<div class="block"></div>
+<div class="block"></div>
+<div class="block"></div>
+<div class="block"></div>
+  </div>
+  <div></div>
+</main>
+  
+</body></html>

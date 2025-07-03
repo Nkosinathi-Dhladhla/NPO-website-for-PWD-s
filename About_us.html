@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>About us</title>
+       <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Explore our website to witness the importance of caring for all PWDs">
+    <meta name="keywords" content="PWDs, NPO, community">
+    <meta charset="ISO-8859-1">
+    <meta charset="windows-1252">
+    <meta charset="UTF-16">
+    <meta charset="ISO-8859-5">
+    <link rel = "stylesheet" href="style.css">
+    <style>
+      h1 {
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="navbar">
+      <img src="Images/Extra Logo-Photoroom.png" class="logo"/>
+      <nav class="nav-bar">
+        <div class="links-align">
+          <a href="Home.html">Home</a>
+          <a href="About_us.html">About us</a>
+          <a href="Services.html">Services</a>
+          <a href="Gallery.html">Gallery</a>
+          <a href="Contact_us.html">Contact us</a>
+          <div class="hamburger-wrapper">
+          <div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+
+           <div class="hamburger-menu" id="hamburgerMenu">
+     <a href="Home.html">Home</a>
+          <a href="About_us.html">About us</a>
+          <a href="Services.html">Services</a>
+          <a href="Gallery.html">Gallery</a>
+          <a href="Contact_us.html">Contact us</a>
+          <a href="enquiry.html">Enquiries</a>
+  </div>
+  </div>
+        </div>
+      </nav>
+      </div>
+    </header>
+  <main>
+  <br><br><br><br><br><br>
+  <div class="border-class">
+  <h1 class="Text-style"><marquee>About us</marquee></h1>
+</div>
+    <br><br><br><br><br><br>
+    <h1>Organization History</h1>
+    <p>
+      Kopano Disabled Movement was founded in 1996 and it was registered in 2006.
+      It was started by the late Mr. Sithembiso Samuel Ndebele who was born on
+      1966/08/23 and passed away on 2024/08/26, He was a founder and member of
+      Kopano Disabled Movement, along with the late Amos Makhonjwa, Dan Koko and
+      other pioneers. It started in a Zozo which is also known as umkhukhu and
+      they decided to approach the municipality for a land to operate in. The
+      aim of the organization is to raise the standard of living and skills
+      development to PWDs. The movement is located at 26952 Madiba Street
+      Kwa-thema Ext 3. It has 45 beneficiaries and 5 employees. We provide the
+      beneficiaries with breakfast and lunch, Monday to Friday.
+    </p>
+    <br>
+    <img src="Images/wheelchair-elderly-man-pushed.jpg" alt="Historical-Image" class="history">
+    <br />
+    <br />
+    <br />
+    <br />
+    <h1>Mission of the Organization</h1>
+    <p>
+      At Kopano Disabled Movement, our mission is to empower and uplift
+      individuals with disabilities by equipping them with different skills,
+      learnerships, workplaces and opportunities needed to achieve independence
+      and opportunities that are in line with or suitable for their
+      disabilities. We as a Non-profit organization believe that by providing
+      the correct support and proper training, disabled individuals can and will
+      break social barriers and lead meaningful, self-sufficient lives.
+    </p>
+    <br/>
+    <br/>
+    <br/>
+    <br/>
+    <h1>Vision of the Organization</h1>
+    <p>
+      Our vision is to develop a society where people with disabilities are
+      recognized, included, empowered and are able to work and create employment
+      for themselves to alleviate poverty and teach them ways to fend for
+      themselves. This will be achieved by encouraging entrepreneurship,
+      fostering a culture of independence and developing strong networks and
+      partnerships with other organizations that support disabled individuals.
+    </p>
+    <br />
+    <br />
+    <br />
+    <br />
+    <h1>Team members of the Organization</h1>
+    <ul>
+      <li>Manager: Kate Malope</li>
+      <li>Administrator: Sizakele Madela</li>
+      <li>Driver: Sibusiso Mndebele</li>
+      <li>Cook's: Nomvula Sibeko and Zoleka Paul</li>
+    </ul>
+   </main>
+  <div class="bottom-Page">
+        <h1>Contact Info</h1>
+        <p>+27 67 688 2316</p>
+        <p>st10489240@rcconnect.edu.za</p>
+        <p>26952 Madiba Street Kwa-Thema ext3</p>
+
+    <footer>&copy;ST10489240 <p><span id="time"></span></p></footer>
+    </div>
+     <script>
+      /*to add the transistion in the sticky header*/
+      window.addEventListener("scroll", function(){
+        const header = document.querySelector("header");
+        header.classList.toggle("scrolled", window.scrollY > 50);
+      });
+
+      /*with this effect text will appear as you scroll*/
+const targets = document.querySelectorAll(".fade-in-target");
+
+function handleScroll() {
+  targets.forEach(target => {
+    const position = target.getBoundingClientRect().top;
+    const screenHeight = window.innerHeight;
+
+    if (position < screenHeight - 100) {
+      target.classList.add("fade-in-visible");
+    }
+  });
+}
+
+window.addEventListener("scroll", handleScroll);
+
+ function toggleMenu() {
+  const menu = document.querySelector(".hamburger-menu");
+  menu.classList.toggle("show");
+}
+
+function updateTime() {
+  const now = new Date();
+  const timeString = now.toLocaleTimeString();
+  document.getElementById("time").textContent = timeString;
+}
+
+setInterval(updateTime, 1000); 
+updateTime(); 
+    </script>
+  </body>
+</html>

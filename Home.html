@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>home_page</title>
+     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Explore our website to witness the importance of caring for all PWDs">
+    <meta name="keywords" content="PWDs, NPO, community">
+    <meta charset="ISO-8859-1">
+    <meta charset="windows-1252">
+    <meta charset="UTF-16">
+    <meta charset="ISO-8859-5">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="navbar">
+      <img src="Images/Extra Logo-Photoroom.png" class="logo"/>
+      <nav class="nav-bar">
+        <div class="links-align">
+          <a href="Home.html">Home</a>
+          <a href="About_us.html">About us</a>
+          <a href="Services.html">Services</a>
+          <a href="Gallery.html">Gallery</a>
+          <a href="Contact_us.html">Contact us</a>
+          <div class="hamburger-wrapper">
+          <div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+
+           <div class="hamburger-menu" id="hamburgerMenu">
+    <a href="Home.html">Home</a>
+          <a href="About_us.html">About us</a>
+          <a href="Services.html">Services</a>
+          <a href="Gallery.html">Gallery</a>
+          <a href="Contact_us.html">Contact us</a>
+          <a href="enquiry.html">Enquiries</a>
+  </div>
+  </div>
+        </div>
+      </nav>
+      </div>
+    </header>
+    <div class="header-background">
+      <div class="header-cover"><h1 class="title-Page">Welcome to the Kopano Disability Movement Page</h1></div>
+    </div>
+    <main>
+      <div class="behind">
+      <div class="semi-heading">
+  <p class="fade-in-target">
+    Where we uplift the standard of 
+    living and skills development to PWD's
+  </p>
+</div>
+</div>
+
+      <br /><br /><br /><br /><br />
+      <div class="back-home">
+        <br /><br /><br /><br /><br /><br /><br /><br /><br /><br/>
+        <div class="container fade-in-target">
+          <div class="text-content">
+            <h1 class="heading">Our Mission</h1>
+            <p class="first-paragraph">
+              Kopano Disabled Movement's mission is to empower individuals with
+              disabilities by providing skills, training, workplace
+              opportunities, and support to help them achieve independence,
+              break social barriers, and lead meaningful, self-sufficient lives. 
+            </p>
+          </div>
+          <img src="Images/1.jpg" class="my-Image" />
+        </div>
+        <div class="container-pt2 fade-in-target">
+            <img src="Images/Background image.png" class="my-imagept2" />
+            <div class="text-contentpt2">
+              <h1 class="heading">Our Vision</h1>
+              <p class="second-paragraph">
+                The vision is to create a society where individuals with disabilities are recognized, included, and empowered to work and create their own employment. This will help alleviate poverty and promote self-sufficiency through entrepreneurship, independence, and strong partnerships with supporting organizations.
+              </p>
+            </div>
+          </div>
+          <div class="container fade-in-target">
+            <div class="text-content">
+              <h1 class="heading">WELCOME!</h1>
+              <p class="first-paragraph">
+                Feel free to explore our page and look through our services! And also feel free to contact us for any queries or assistance at the Contact_us page.
+              </p>
+            </div>
+            <img src="Images/3.jpg" class="my-Image" />
+          </div>
+          <div class="staff-members">
+            <button class="staffButton" onclick="openLightbox(4)">
+              <strong>MANAGER:</strong>
+              <br>
+            <img src="Images/WhatsApp Image 2025-05-03 at 17.48.50.jpeg" alt="manager">
+            <strong> Kate Malope</strong>
+            </button>
+            <button class="staffButton" onclick="openLightbox(15)">
+              <strong>ADMINISTRATOR</strong> 
+              <br><br>
+            <img src="Images/5.jpg" alt="administrator">
+            <br><br>
+           <strong>Sizakele Madela</strong>
+            </button>
+            <button class="staffButton" onclick="openLightbox(14)">
+              <strong>DRIVER</strong>
+            <img src="Images/8.jpg" alt="Driver"> 
+           <strong>Sibusiso Mndebele</strong>
+            </button>
+            <button class="staffButton" onclick="openLightbox(16)">
+               <strong>COOK</strong>
+            <br>
+            <img src="Images/9.jpg" alt="cook">
+            <strong> Nomvula Sibeko</strong>
+            </button>
+          </div>
+          <div id="lightbox" class="lightbox">
+  <span class="close" onclick="closeLightbox()">×</span>
+  <img id="lightbox-img">
+  <div class="nav left" onclick="prevImage()">&#10094;</div>
+  <div class="nav right" onclick="nextImage()">&#10095;</div>
+</div>
+           <div class="contact-link">
+          <h1 class="connection">Connect with us!</h1>
+          <a href="Contact_us.html" class="aLink"><button class="outer-button"><strong>Contact Page</strong></button></a>
+          </div>
+          <br><br><br>
+            <h1 class="connection">Don't hesitate to explore the page to find out more about us!</h1>
+            <div class="aboutUsLink">
+            <a href="About_us.html"><button  class="inner-button">About us</button></a>
+            <a href="Services.html"><button  class="inner-button">Services</button></a>
+            <a href="Gallery.html"><button  class="inner-button">Gallery</button></a>
+          </div>
+          <br><br><br><br><br>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3576.254631902292!2d28.417209908482647!3d-26.318253068527987!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e9526ebd0d6fe7b%3A0x6a1688f1bea312ee!2sKopano%20Supermarket!5e0!3m2!1sen!2sza!4v1750266118317!5m2!1sen!2sza" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </main>
+     <div class="bottom-Page">
+        <h1>Contact Info</h1>
+        <p>+27 67 688 2316</p>
+        <p>st10489240@rcconnect.edu.za</p>
+        <p>26952 Madiba Street Kwa-Thema ext3</p>
+
+    <footer>&copy;ST10489240 <p><span id="time"></span></p></footer>
+    </div>
+    <script>
+      /*to add the transistion in the sticky header*/
+      window.addEventListener("scroll", function(){
+        const header = document.querySelector("header");
+        header.classList.toggle("scrolled", window.scrollY > 50);
+      });
+
+      /*with this effect text will appear you scroll*/
+const targets = document.querySelectorAll(".fade-in-target");
+
+function handleScroll() {
+  targets.forEach(target => {
+    const position = target.getBoundingClientRect().top;
+    const screenHeight = window.innerHeight;
+
+    if (position < screenHeight - 200) {
+      target.classList.add("fade-in-visible");
+    }
+  });
+}
+
+window.addEventListener("scroll", handleScroll);
+
+ function toggleMenu() {
+  const menu = document.querySelector(".hamburger-menu");
+  menu.classList.toggle("show");
+}
+
+const images = [
+  "Images/1.jpg",
+  "Images/2.jpg",
+  "Images/3.jpg",
+  "Images/4.jpeg",
+  "Images/WhatsApp Image 2025-05-03 at 17.48.50.jpeg",
+  "Images/6.jpeg",
+  "Images/7.jpeg",
+  "Images/10.jpeg",
+  "Images/11.jpeg",
+  "Images/12.jpeg",
+  "Images/13.jpeg",
+  "Images/14.jpeg",
+  "Images/15.jpeg",
+  "Images/16.jpeg",
+  "Images/8.jpg",
+  "Images/5.jpg",
+  "Images/9.jpg"
+];
+
+let currentIndex = 0;
+
+function openLightbox(index) {
+  currentIndex = index;
+  document.getElementById("lightbox-img").src = images[currentIndex];
+  document.getElementById("lightbox").style.display = "block";
+}
+
+function closeLightbox() {
+  document.getElementById("lightbox").style.display = "none";
+}
+
+function nextImage() {
+  currentIndex = (currentIndex + 1) % images.length;
+  document.getElementById("lightbox-img").src = images[currentIndex];
+}
+
+function prevImage() {
+  currentIndex = (currentIndex - 1 + images.length) % images.length;
+  document.getElementById("lightbox-img").src = images[currentIndex];
+}
+
+function updateTime() {
+  const now = new Date();
+  const timeString = now.toLocaleTimeString();
+  document.getElementById("time").textContent = timeString;
+}
+
+setInterval(updateTime, 1000); 
+updateTime(); 
+    </script>
+  </body>
+</html>
